@@ -2,7 +2,7 @@ name: Todo App CI
 
 on:
   push:
-    branches: [ master ]
+    branches: [ master, main ]
     paths:
       - '10_todo_Context_local/**'
       - '.github/workflows/TODO.yml'
