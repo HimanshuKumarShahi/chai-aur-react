@@ -3,18 +3,17 @@ import { createContext, useContext } from "react";
 // The value you want the context to have when there is no matching Provider in the tree above the component reading the context. This is meant as a "last resort" fallback.
 
 export const TodoContext = createContext({
-    todos:[
-        {
-            id:1,
-            todo:"Todo Testing",
-            completed:false
-        }
-    ],
-    addTodo: (todo)=>{},
-    updateTodo:(id , todo)=>{},
-    deleteTodo:(id)=>{},
-    toggleComplete:(id)=>{},
-
+  todos: [
+    {
+      id: 1,
+      todo: "Todo msg",
+      completed: false,
+    },
+  ],
+  addTodo: () => {},
+  updateTodo: () => {},
+  deleteTodo: () => {},
+  toggleComplete: () => {},
 });
 
 export const useTodo = () => {
